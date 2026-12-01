@@ -1,8 +1,8 @@
 {
-  "version": "2.26.48.12",
-  "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.26.48.12&extension=zip&configuration=Release&branch=master&is_buck=true",
+  "version": "2.26.48.14",
+  "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.26.48.14&extension=zip&configuration=Release&branch=master&is_buck=true",
   "hashes": {
-    "x86_64-darwin": "sha256-8av1gHoDyhbaK+cobMMhdwzgF564AdLMXvGwHt9/Dp0=",
-    "aarch64-darwin": "sha256-8av1gHoDyhbaK+cobMMhdwzgF564AdLMXvGwHt9/Dp0="
+    "x86_64-darwin": "sha256-fZajtp32WqeLe16pioKUGHRvBaSud8Q3YHwfzyRqaS0=",
+    "aarch64-darwin": "sha256-fZajtp32WqeLe16pioKUGHRvBaSud8Q3YHwfzyRqaS0="
   }
 }
