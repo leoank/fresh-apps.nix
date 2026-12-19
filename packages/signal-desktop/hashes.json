@@ -1,9 +1,9 @@
 {
-  "version": "8.39.1",
-  "linuxUrl": "https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_8.39.1_amd64.deb",
+  "version": "8.39.3",
+  "linuxUrl": "https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_8.39.3_amd64.deb",
   "hashes": {
-    "x86_64-linux": "sha256-1SLSexU7tdP4HM4BrIOi/uUWKgxdLDSowmqjRirn5Yc=",
-    "aarch64-darwin": "sha256-fVdhzKuduYe5vZpc7isYDjjlH9xRlyD0luqltOC62C8=",
-    "x86_64-darwin": "sha256-fVdhzKuduYe5vZpc7isYDjjlH9xRlyD0luqltOC62C8="
+    "x86_64-linux": "sha256-g7meBi3FJZhx2s1pKgacj0JoIoRZgdqxDQVA4Lwy0qE=",
+    "aarch64-darwin": "sha256-mHc93QzyttUeNu+o93/3xPJAhLcSfqWZypXZA50Llp8=",
+    "x86_64-darwin": "sha256-mHc93QzyttUeNu+o93/3xPJAhLcSfqWZypXZA50Llp8="
   }
 }
